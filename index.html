@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>TOTI HUB</title>
+<style>
+body { background:#0f0f0f; color:white; font-family:sans-serif; text-align:center; }
+button { padding:12px 20px; margin:10px; background:#00ff00; border:none; font-size:16px; cursor:pointer; border-radius:8px; }
+textarea { width:90%; height:300px; margin-top:20px; background:#1a1a1a; color:white; border-radius:8px; padding:10px; }
+h1 { margin-top:30px; }
+.warn { color:red; font-weight:bold; }
+</style>
+</head>
+<body>
+
+<h1>TOTI HUB BETA</h1>
+<p>Mobile • Sin clave • En desarrollo</p>
+<p class="warn">⚠️ Algunas funciones pueden tener riesgo de baneo</p>
+
+<textarea id="script">
+-- AQUÍ PEGA TU SCRIPT DE ROBLOX
+</textarea>
+<br>
+<button onclick="copyScript()">Copiar Script</button>
+
+<script>
+function copyScript() {
+  let t = document.getElementById("script");
+  t.select();
+  t.setSelectionRange(0, 999999);
+  document.execCommand("copy");
+  alert("Script copiado 🔥");
+}
+</script>
+
+</body>
+</html>
